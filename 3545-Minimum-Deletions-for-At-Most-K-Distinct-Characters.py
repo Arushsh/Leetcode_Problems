@@ -1,5 +1,6 @@
 class Solution:
     def minDeletion(self, s: str, k: int) -> int:
+
         duct = {}
         for i in s:
             duct[i]= duct.get(i,0)+1
@@ -13,3 +14,5 @@ class Solution:
             for i in range(d):
                 s=s+res[i]
             return s
+
+        
